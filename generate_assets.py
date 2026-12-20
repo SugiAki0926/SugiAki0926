@@ -38,7 +38,7 @@ def density(mu, sigma, stroke, dashed=False):
 
 
 header = (
-    label(23, 53, "SugiAki0926", 35, NAVY, 700)
+    label(23, 83, "SugiAki0926", 35, NAVY, 700)
     + '<path d="M481 24V112H652" stroke="#a5b6b9" stroke-width="1" fill="none"/>'
     + "".join(
         f'<path d="M481 {y}H652" stroke="#e0e8e5" fill="none"/>'
