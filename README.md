@@ -7,6 +7,5 @@
   <a href="https://github.com/SugiAki0926/statistical_note"><img src="./assets/statistical-note.svg" alt="Statistical Note — Statistics, Bayesian modeling, causal inference and machine learning." width="100%"></a>
   <a href="https://github.com/SugiAki0926/Statistical_Mathematics"><img src="./assets/mathematics-note.svg" alt="Statistical Mathematics Note — Probability theory and mathematical statistics." width="100%"></a>
   <a href="https://github.com/SugiAki0926/sql_note"><img src="./assets/sql-note.svg" alt="SQL Query Note — SQL techniques for data analysis." width="100%"></a>
-  <img src="./assets/sdap-heading.svg" alt="Small Data Analytics Platform — Hands-on data engineering and analytics engineering." width="100%">
   <img src="./assets/footer.svg" alt="" width="100%">
 </p>
