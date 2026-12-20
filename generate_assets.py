@@ -64,6 +64,7 @@ ICONS = {
     "chart": '<path d="M1 25V2M1 25H29M3 23C8 23 9 20 13 12S20 3 23 12S26 23 29 23"/>',
     "sigma": '<path d="M24 4H5L16 14L5 25H24M24 4V8M24 25V21"/>',
     "database": '<ellipse cx="15" cy="6" rx="12" ry="4"/><path d="M3 6V23C3 29 27 29 27 23V6M3 14C3 20 27 20 27 14"/>',
+    "workflow": '<rect x="1" y="1" width="10" height="10" rx="2"/><rect x="19" y="19" width="10" height="10" rx="2"/><path d="M11 6H24V19M20 15L24 19L28 15"/>',
 }
 
 
@@ -100,4 +101,10 @@ note(
     "sigma",
 )
 note("sql-note", "SQL Query Note", "SQL techniques for data analysis.", "database")
+note(
+    "data-engineering-note",
+    "Data Engineering Note",
+    "Small Data Analytics Platform.",
+    "workflow",
+)
 save("footer", 18, f'<path d="M23 9H657" stroke="{TEAL}" stroke-width="2"/>')
