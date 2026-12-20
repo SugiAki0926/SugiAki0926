@@ -51,7 +51,7 @@ header = (
     + label(574, 131, "θ", 14, TEAL, 400, 'text-anchor="middle"')
     + f'<path d="M23 145H657" stroke="{TEAL}" stroke-width="2"/>'
 )
-save("header-profile", 156, header)
+save("header-profile-v2", 156, header)
 save(
     "study-heading",
     47,
