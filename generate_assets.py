@@ -4,6 +4,7 @@ Python 3 standard library only; no tokens or network required.
 
 from pathlib import Path
 from html import escape
+from math import exp, pi, sqrt
 
 ASSETS = Path(__file__).resolve().parent / "assets"
 ASSETS.mkdir(exist_ok=True)
@@ -25,11 +26,32 @@ def save(name, height, inner, background=BG):
     (ASSETS / (name + ".svg")).write_text(svg, encoding="utf-8")
 
 
+def density(mu, sigma, stroke, dashed=False):
+    pts = []
+    for i in range(121):
+        z = -4 + 8 * i / 120
+        x = 481 + 171 * i / 120
+        y = 112 - 102 * exp(-0.5 * ((z - mu) / sigma) ** 2) / (sigma * sqrt(2 * pi))
+        pts.append(f"{x:.2f},{y:.2f}")
+    dash = 'stroke-dasharray="5 4"' if dashed else ""
+    return f'<polyline points="{" ".join(pts)}" stroke="{stroke}" stroke-width="2" fill="none" {dash}/>'
+
+
 header = (
     label(23, 53, "SugiAki0926", 35, NAVY, 700)
-    + f'<path d="M23 79H657" stroke="{TEAL}" stroke-width="2"/>'
+    + '<path d="M481 24V112H652" stroke="#a5b6b9" stroke-width="1" fill="none"/>'
+    + "".join(
+        f'<path d="M481 {y}H652" stroke="#e0e8e5" fill="none"/>'
+        for y in (34, 54, 74, 94)
+    )
+    + '<path d="M574 24V112" stroke="#96b1b3" stroke-dasharray="3 4" fill="none"/>'
+    + density(-0.7, 1.25, "#96a9b0", True)
+    + density(0.35, 0.62, TEAL)
+    + label(487, 23, "p(θ)", 12, MUTED)
+    + label(574, 131, "θ", 14, TEAL, 400, 'text-anchor="middle"')
+    + f'<path d="M23 145H657" stroke="{TEAL}" stroke-width="2"/>'
 )
-save("header", 90, header)
+save("header", 156, header)
 save(
     "study-heading",
     47,
