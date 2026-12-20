@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="SugiAki0926" width="100%">
+  <img src="./assets/header-profile.svg" alt="SugiAki0926" width="100%">
 </p>
 
 <p align="center">
